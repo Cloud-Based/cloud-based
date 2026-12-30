@@ -1,5 +1,9 @@
 # 💫 About Me:
-I’m currently learning and exploring Back-End Developers
+Full-Stack Web Developer specializing in Laravel, Vue.js, REST API Development, and Database Management.
+
+Experienced in building and maintaining web applications, designing scalable APIs, and developing custom business solutions.
+
+Currently exploring AI integration and modern web technologies.
 
 
 ## 🌐 Socials:
